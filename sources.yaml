@@ -18,6 +18,10 @@ rss:
     url: "https://news.ycombinator.com/rss"
     fetch_full_content: true  # HN RSSは本文を含まないため必須
 
+  - name: "hatena-it"
+    url: "https://b.hatena.ne.jp/hotentry/it.rss"
+    fetch_full_content: true  # ホットエントリはリンク集のため元記事から全文取得
+
 web:
   # 例: 特定のWebページを収集
   # 注意: anthropic.com はビルドごとにクラス名のハッシュが変わることがある。
